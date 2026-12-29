@@ -2,6 +2,8 @@
 
 Site em produção: https://canterapias.com.br
 
+![Página inicial do site CAN Terapias](docs/screenshots/home.png)
+
 ## Contexto
 
 Site institucional responsivo desenvolvido por Pedro Nadalon Klippel e publicado em junho de 2026, em menos de um mês.
